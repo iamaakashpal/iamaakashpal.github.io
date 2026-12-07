@@ -1,763 +1,299 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aakash Pal | Portfolio</title>
-    <link rel = "icon" href = "img/Profile.jpg" type = "image/x-icon">
-    <link rel="stylesheet" href="styles/styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <script src="https://kit.fontawesome.com/28c5417511.js" crossorigin="anonymous"></script>
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aakash Shyam Pal — AI Engineer</title>
+  <meta name="description" content="AI Engineer with ~3 years building production GenAI systems. LangGraph, RAG, MCP, LLMOps. Senior Software Engineer at Saama Technologies."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
 </head>
-<body class="main-content">
-    <header class="container header active" id="home">
-        <div class="header-content">
-            <div class="left-header">
-                <div class="h-shape"></div>
-                <div class="image">
-                    <img src="img/Profile.jpg" style="border: 2px solid #000000;" alt="">
-                </div>
-            </div>
-            <div class="right-header">
-                <!-- <h1 class="name">
-                    Hi, I'm <span>Aakash Shyam Pal,</span>
-                    A Machine Learning Engineer, Data Scientist, and Data Analyst.
-                </h1> -->
-                <!-- <p>
-                    Hello There, I'm Aakash Shyam Pal. <br>
-                    A Machine Learning Engineer, Data Scientist, and Data Analyst.
-                </p> -->
-                <!-- <p style="font-family: 'Comic Sans MS', cursive; font-weight: bold;">
-                    Hello There, I'm Aakash Shyam Pal. <br>
-                    A Machine Learning Engineer, Data Scientist, and Data Analyst.
-                </p> -->
-                <p style="font-weight: bold; font-style: italic;">
-                    Hello There, I'm <span style="color: #F56692;">Aakash Shyam Pal.</span> <br>
-                    A Machine Learning Engineer, Data Scientist, and Data Analyst.
-                </p>
-                
+<body>
 
+<!-- NAV -->
+<nav class="nav">
+  <span class="nav-logo">aakash<span class="accent">.</span>pal</span>
+  <ul class="nav-links">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact" class="nav-cta">Hire me</a></li>
+  </ul>
+</nav>
 
-                
-                <!-- <p>
-                    Hi there! My name is Aakash Pal, and I am pursuing a Full Stack Data Science course at ineuron.ai. 
-                    I am passionate about ever-growing technology, especially in Data Science and Machine Learning.                   
-                </p> -->
-                <div class="btn-con">
-                    <a href="img/Aakash_Pal_Resume.pdf" download="" class="main-btn">
-                        <span class="btn-text">Download Resume</span>
-                        <!-- <span class="btn-icon"><i class="fas fa-download"></i></span> -->
-                        <span class="btn-ico"></i></span>
-                    </a>
-                </div>
-            </div>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="terminal-window">
+      <div class="terminal-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="terminal-title">~/aakash — zsh</span>
+      </div>
+      <div class="terminal-body">
+        <div class="term-line"><span class="prompt">$</span> <span class="cmd" id="cmd1"></span></div>
+        <div class="term-output" id="out1" style="display:none">
+          <div>aakash — AI Engineer, ~3 years building production GenAI</div>
         </div>
-    </header>
-    <main>
-        <section class="container about" id="about">
-            <div class="main-title">
-                <h2>About <span>me</span><span class="bg-text"> </span></h2>
-            </div>
-            <div class="about-container">
-                <div class="left-about">
-                    <!-- <h4>Information About me</h4> -->
-                    <!-- <p>
-                        Detail-oriented Technical Customer Support Executive with 1.11 years of experience providing exceptional
-                         customer service and technical support. Possesses a strong interest and passion for data science, 
-                         with skills in Python, SQL, Excel, Power BI, statistics, and machine learning. Seeking a challenging role
-                          in the field of data science to leverage my technical support experience and data analysis skills to help drive business 
-                          insights and optimize organizational performance.
-                    </p> -->
-                    <p>
-                        A committed professional with a strong foundation in Machine Learning gained experienced 
-                        over 1.5 years of immersive internship. Backed by 1.10 years of Technical Customer Support involvement,
-                         showcasing adapt troubleshooting abilities and effective communication. Driven by an authentic enthusiasm 
-                         for data-driven solutions, I aim to excel in a Machine Learning role and make impactful contributions to
-                          a team dedicated to innovation and cutting-edge technologies.
-                    </p>
-                    <div class="btn-con">
-                        <a href="img/Aakash_Pal_Resume.pdf" download="" class="main-btn">
-                            <span class="btn-text">Download Resume</span>
-                            <!-- <span class="btn-icon"><i class="fas fa-download"></i></span> -->
-                            <span class="btn-ico"></i></span>
-                        </a>
-                    </div>
-                </div>
-                <div class="right-about">
-                    <div class="about-item">
-                        <div class="abt-text">
-                            <p class="large-text">7+</p>
-                            <p class="small-text">Projects <br /> Completed</p>
-                        </div>
-                    </div>
-                    <div class="about-item">
-                        <div class="abt-text">
-                            <p class="large-text">1.10</p>
-                            <p class="small-text">Years of <br /> experience as a Technical Customer Support Executive</p>
-                        </div>
-                    </div>
-                    <!-- box number 3 -->
-                    <div class="about-item">
-                        <div class="abt-text">
-                            <p class="large-text">1.5+</p>
-                            <p class="small-text">Years of <br />Internship experience in Machine Learning.</p>
-                        </div>
-                    </div>
-                    <!-- box number 4 -->
-                    <div class="about-ite">
-                        <div class="abt-text">
-                            <!-- <p class="large-text">400+</p>
-                            <p class="small-text">Customer <br /> reviews</p> -->
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="about-stats">
-                <h4 class="stat-title">My <span style="color: #F56692;">Skills</span></h4>
-                <!-- <div class="progress-bars">
-                    <div class="progress-bar">
-                        <p class="prog-title">Python</p>
-                        <div class="progress-con">
-                            <p class="prog-text">80%</p>
-                            <div class="progress">
-                                <span class="python"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">Flask API</p>
-                        <div class="progress-con">
-                            <p class="prog-text">80%</p>
-                            <div class="progress">
-                                <span class="flaskapi"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">Mongo DB</p>
-                        <div class="progress-con">
-                            <p class="prog-text">75%</p>
-                            <div class="progress">
-                                <span class="mongodb"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">My SQL</p>
-                        <div class="progress-con">
-                            <p class="prog-text">75%</p>
-                            <div class="progress">
-                                <span class="mysql"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">Machine Learning</p>
-                        <div class="progress-con">
-                            <p class="prog-text">80%</p>
-                            <div class="progress">
-                                <span class="ml"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">MLOps</p>
-                        <div class="progress-con">
-                            <p class="prog-text">80%</p>
-                            <div class="progress">
-                                <span class="mlops"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">Statistics</p>
-                        <div class="progress-con">
-                            <p class="prog-text">85%</p>
-                            <div class="progress">
-                                <span class="statistics"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">Power BI</p>
-                        <div class="progress-con">
-                            <p class="prog-text">80%</p>
-                            <div class="progress">
-                                <span class="powerbi"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">Excel</p>
-                        <div class="progress-con">
-                            <p class="prog-text">80%</p>
-                            <div class="progress">
-                                <span class="excel"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">HTML 5</p>
-                        <div class="progress-con">
-                            <p class="prog-text">80%</p>
-                            <div class="progress">
-                                <span class="html"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">CSS</p>
-                        <div class="progress-con">
-                            <p class="prog-text">80%</p>
-                            <div class="progress">
-                                <span class="csss"></span>
-                            </div>
-                        </div>
-                    </div>
-                </div> -->
-                <div class="progress-bars">
-                    <div class="progress-bar">
-                        <p class="prog-title"><span style="color: #F56692;">Programming</span> : Python</p>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title"><span style="color: #F56692;">Databases</span> : MySQL, MongoDB</p>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title"><span style="color: #F56692;">Machine Learning</span> : Scikit - learn, Natural Language Processing</p>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title"><span style="color: #F56692;">MLOps</span> : Github Actions, Docker, Sagemaker</p>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title"><span style="color: #F56692;">Version Control </span>: Git, Github, Gitlab</p>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title"><span style="color: #F56692;">Cloud Platforms </span>: AWS, Azure</p>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title"><span style="color: #F56692;">Statistics </span>: Statistics and Probability</p>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title"><span style="color: #F56692;">APIs </span>: Flask</p>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title"><span style="color: #F56692;">Data Visualization </span>: Power BI</p>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title"><span style="color: #F56692;">Web Technologies</span> : HTML, CSS, Bootstrap</p>
-                    </div>
-                </div>
-            </div>
-            <h4 class="stat-title">My <span style="color: #F56692;">Experience</span></h4>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <p class="tl-duration">08/2022 - present</p>
-                    <h5>Machine Learning Intern <a href="https://s3.ap-south-1.amazonaws.com/internship.ineuron.ai/certificates/2d7f54f5-d002-432c-92cc-f0f353089405.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-sharp fa-solid fa-up-right-from-square"></i></a><span> - iNeuron.ai (Remote)</span></h5>
-                    <!-- <p>
-                        <b>•</b> Used <b>Numpy</b> and <b>Pandas</b> to clean and prepare data for modeling, including feature engineering to select and transform 
-                        relevant data for better prediction accuracy.<br><br>
-                        <b>•</b> Utilized <b>Seaborn</b> and <b>Matplotlib</b> to visualize data distributions and correlations and analyze the relationships between 
-                        various features and the target variable.<br><br>
-                        <b>•</b> Evaluated multiple regression models and ultimately chose <b>GradientBoostingRegressor</b> as the best option based on its 
-                        performance in terms of accuracy and metrics such as <b>R-Squared</b> and <b>Adjusted R-Squared</b>.<br><br>
-                        <b>•</b> Trained the <b>GradientBoostingRegressor</b> model using the prepared data and tuned hyperparameters to optimize its 
-                        performance and achieve the desired level of accuracy.<br><br>
-                        <b>•</b> Achieved an <b>accuracy</b> of <b>85%</b> on the test set, with an <b>Adjusted R-Squared</b> of <b>0.87</b>, <b>R-Squared</b> of <b>0.87</b>, and an <b>RMSE</b> of 
-                    <b>4718.74</b>, indicating a highly accurate and precise model for insurance premium prediction.<br><br>
-                        <b>•</b> Develop a <b>Flask</b>-based web page user interface that enables end-users to input their data and get an estimated <b>insurance 
-                        premium</b> based on the model's predictions.
-                    </p> -->
-                    <p>
-                    <b>•</b> <b><span style="color: #F56692;">Project</span></b> : Women Affair Prediction<br><br>
-                    <b>•</b> <b><span style="color: #F56692;">Objective</span></b> : Predict the likelihood of women engaging in affairs.<br><br>
-                    <b>•</b> Constructed predictive models using diverse machine learning tools to forecast women's involvement in affairs.<br><br>
-                    <b>•</b> Identified Logistic Regression as the optimal model, achieving an accuracy of 67%.<br><br>
-                    <b>•</b> Developed a user-friendly Flask-based web application and launched it on the railway.app platform.<br><br>
-                    
-                    <b>•</b> <b><span style="color: #F56692;">Project</span></b> : Insurance Premium Prediction<br><br>
-                    <b>•</b> <b><span style="color: #F56692;">Objective</span></b> : Predict insurance premium amounts for customers.<br><br>
-                    <b>•</b> Executed a successful machine learning model for insurance premium prediction.<br><br>
-                    <b>•</b> Recognized GradientBoostingRegressor as the top-performing model, achieving an Adjusted R-squared value of 0.87.<br><br>
-                    <b>•</b> Established a user-friendly Flask-based web application and deployed it on AWS EC2.
-                    </p>
-                </div>
-                <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <p class="tl-duration">01/2023 - 02/2023</p>
-                    <h5>Data Science & Business Analytics Intern <a href="https://links-truecertificates.s3.ap-south-1.amazonaws.com/published/2023-25-27/BRR634PP9U.png" target="_blank" rel="noopener noreferrer"><i class="fa-sharp fa-solid fa-up-right-from-square"></i></a><span> - The Sparks Foundation (Remote)</span></h5>
-                    <p>
-                        <!-- <b>•</b> Conducted a supervised learning project using <b>Linear Regression</b> to predict the percentage of a student based on their study hours.<br><br>
-                        <b>•</b> Conducted an unsupervised learning project using <b>KMeans</b> on the Iris dataset to identify the optimum number of clusters. Created visual representations of the data to present to stakeholders. Used the <b>elbow</b> method to determine the optimal number of <b>clusters</b>.<br><br>
-                        <b>•</b> Conducted a classification project using <b>DecisionTreeClassifier</b> on the Iris dataset to create a decision tree classifier. Visualized the results in a graphical format to make it easy for stakeholders to interpret.Achieved an <b>accuracy score</b> of <b>96%</b>.<br><br>
-                        <b>•</b> Acquired technical skills in Python programming, data preprocessing, data visualization, machine learning algorithms, and model evaluation techniques.<br><br>
-                        <b>•</b> Developed strong proficiency in libraries such as Pandas, NumPy, Matplotlib, Scikit-Learn, and Seaborn. -->
-                        <b>•</b> <b><span style="color: #F56692;">Supervised Learning Project - Predictive Analysis</span></b> : Applied Linear Regression to anticipate students' academic
-                        performance based on study hours, unveiling insights into performance patterns.<br><br>
-                        <b>•</b> <b><span style="color: #F56692;">Unsupervised Learning Project - Cluster Analysis</span></b> : Implemented KMeans on the Iris dataset to pinpoint optimal
-                        clusters for flower species classification. Enhanced classification accuracy through effective data pattern
-                        visualization using the elbow method.<br><br>
-                        <b>•</b> <b><span style="color: #F56692;">Classification Project - Decision Tree Modeling</span></b> : Developed a DecisionTreeClassifier for predicting flower species
-                        in the Iris dataset. Achieved an outstanding 96% accuracy with clear graphical representations.<br><br>
-                        <b>•</b> <b><span style="color: #F56692;">Technical Proficiency</span></b> : Gained hands-on expertise in Python programming, data preprocessing, and
-                        visualization. Leveraged machine learning algorithms using libraries including Pandas, NumPy, Matplotlib,
-                        Scikit-Learn, and Seaborn.
-
-                    </p>
-                </div>
-                <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <p class="tl-duration">06/2022 - 07/2022</p>
-                    <h5>Business Intelligence Intern <a href="https://s3.ap-south-1.amazonaws.com/internship.ineuron.ai/certificates/f7f0b387-47e0-4f03-85f5-04f641ec6660.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-sharp fa-solid fa-up-right-from-square"></i></a><span> - iNeuron.ai (Remote)</span></h5>
-                    <p>
-                        <!-- <b>•</b> Developed a <b>Power BI</b> dashboard to visualize and analyze <b>bird strike</b> data from the <b>FAA</b> between 2000-
-                        2011 in the United States.<br><br>
-                        <b>•</b> Perform <b>data cleaning</b> and <b>preprocessing</b> to ensure data accuracy and consistency before integrating it into 
-                        the Power BI dashboard.<br><br>
-                        <b>•</b> Created a variety of <b>visualizations</b> such as maps, bar charts, pie charts, donut charts, and line charts to display 
-                        critical metrics such as bird strikes by location, flight phase, and species.
-                        <b>•</b> Implemented interactive features such as filters and slicers to allow users to explore the data in more detail and to identify 
-                        high-risk areas for bird strikes.<br><br>
-                        <b>•</b> Analyzed the bird strike data and identified that the highest number of bird strikes occurred during the landing phase of 
-                        flights and that gulls were the most common species involved in strikes. -->
-                        <b>•</b> Analyzed critical metrics to identify high-risk flight phases and bird species linked to bird strikes.<br><br>
-                        <b>•</b> Constructed a Power BI dashboard, visualizing FAA bird strike data (2000 - 2011) for the United States.<br><br>
-                        <b>•</b> Highlighted landing phases as particularly vulnerable to bird strikes, with gulls frequently involved.                        
-                    </p>
-                </div>
-                <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <p class="tl-duration">02/2020 - 11/2021</p>
-                    <h5>Technical Customer Support Executive <a href="https://github.com/iamaakashpal/iamaakashpal.github.io/blob/main/document/Dytel.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-sharp fa-solid fa-up-right-from-square"></i></a><span> - Dytel Technology Group (On-site)</span></h5>
-                    <p>
-                        <b>•</b> Installed Dyne software in restaurants, configuring operational parameters and POS hardware peripherals.<br><br>
-                        <b>•</b> Diagnosed operational issues and provided customer training.<br><br>
-                        <b>•</b> Conducted online installation and delivered technical support for Dyne's range of software products and services.
-                    </p>
-                </div>
-
-            </div>
-            <h4 class="stat-title">My<span style="color: #F56692;"> Education</span></h4>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <p class="tl-duration">2019</p>
-                    <h5>B.Sc. Information Technology <a href="https://github.com/iamaakashpal/iamaakashpal.github.io/blob/main/document/BSC-IT.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-sharp fa-solid fa-up-right-from-square"></i></a>
-                            <br><span> • <a href="https://sathayecollege.edu.in/" target="_blank" rel="noopener noreferrer"><i>Sathaye College</i></a></span>
-                            <br><span> • <a href="https://mu.ac.in/" target="_blank" rel="noopener noreferrer"><i>University Of Mumbai, India</i></a></span>
-                            <br><span> • <i>CGPI</i> : <i>6.98 / 10</i></span>                        
-                    </h5>                    
-                </div>
-                <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <p class="tl-duration">2016</p>
-                    <h5>H.S.C <a href="https://github.com/iamaakashpal/iamaakashpal.github.io/blob/main/document/12.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-sharp fa-solid fa-up-right-from-square"></i></a>
-                            <br><span> • <a href="https://ismailyusufcollege.com/" target="_blank" rel="noopener noreferrer"><i>Ismail Yusuf College</i></a></span>
-                            <br><span> • <a href="https://mahahsscboard.in/" target="_blank" rel="noopener noreferrer"><i>MSBSHSE</i></a></span>
-                            <br><span> • <i>Percentage</i> : <i>60%</i></span>
-                    </h5>
-                </div>
-                <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <p class="tl-duration">2014</p>
-                    <h5>S.S.C <a href="https://github.com/iamaakashpal/iamaakashpal.github.io/blob/main/document/10.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-sharp fa-solid fa-up-right-from-square"></i></a>
-                        <br><span> • <a href="https://gnhsandheri.in/" target="_blank" rel="noopener noreferrer"><i>Guru Nanak English High School</i> </a></span>
-                        <br><span> • <a href="https://mahahsscboard.in/" target="_blank" rel="noopener noreferrer"><i>MSBSHSE</i></a></span>
-                        <br><span> • <i>Percentage</i> : <i>73%</i></span>
-                    </h5>
-                </div>
-
-            </div>
-        </section>
-        <section class="container" id="portfolio">
-            <div class="main-title">
-                <h2>My <span>Projects</span><span class="bg-text"> </span></h2>
-            </div>
-            <p class="port-text">
-                Here is some of my work that I've done in various programming languages.
-            </p>
-            <div class="portfolios">
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/port1.png" alt="" style="border: 1px;;">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Resources</h3>
-                        <div class="icons">
-                            <a title="View on GitHub" href="https://github.com/iamaakashpal/Review-Scrapper" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a title="View Application" href="#" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fas fa-solid fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <center><p>Flipkart Review Scrapper</p></center>
-                </div>
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/port2.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Resources</h3>
-                        <div class="icons">
-                            <a title="View on GitHub" href="https://github.com/iamaakashpal/Data-Visualization-of-Bird-Strikes-between-2000-2011" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <!-- <a href="#" class="icon">
-                                <i class="fas fa-solid fa-link"></i>
-                            </a> -->
-                            <a title="View on YouTube" href="https://youtu.be/NTu6ilK4tXA" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fab fa-youtube"></i>
-                            </a>
-                        </div>
-                    </div>
-                <center><p>Data Visualization of Bird Strike</p></center>
-                </div>
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/port3.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Resources</h3>
-                        <div class="icons">
-                            <a title="View on GitHub" href="https://github.com/iamaakashpal/Airfoil-Pressure-Prediction" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a title="View Application" href="#" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fas fa-solid fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                <center><p>NASA Airfoil Pressure Prediction</p></center>
-                </div>
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/port4.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Resources</h3>
-                        <div class="icons">
-                            <a title="View on GitHub" href="https://github.com/iamaakashpal/Boston-House-Price-Prediction" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a title="View Application" href="https://boston-house-price--prediction.up.railway.app/" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fas fa-solid fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                <center><p>Boston House Price Prediction</p></center>
-                </div>
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/port6.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Resources</h3>
-                        <div class="icons">
-                            <a title="View on GitHub" href="https://github.com/iamaakashpal/Insurance-Premium-Prediction" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a title="View Application" href="#" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fas fa-solid fa-link"></i>
-                            </a>
-                            <a title="View on YouTube" href="https://youtu.be/t7ZqNa-Gq7I" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fab fa-youtube"></i>
-                            </a>
-                        </div>
-                    </div>
-                <center><p>Insurance Premium Prediction</p></center>
-                </div>
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/port5.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Resources</h3>
-                        <div class="icons">
-                            <a title="View on GitHub" href="https://github.com/iamaakashpal/Credit-Card-Default-Prediction-CI-CD-Pipline" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a title="View Application" href="#" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fas fa-solid fa-link"></i>
-                            </a>
-                            <a title="View on YouTube" href="#" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fab fa-youtube"></i>
-                            </a>
-                        </div>
-                    </div>
-                <center><p>Credit Card Default Prediction</p></center><h3 class="ongoing">(Ongoing)</h3>
-                </div>
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/port7.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Resources</h3>
-                        <div class="icons">
-                            <a title="View on GitHub" href="https://github.com/iamaakashpal/Woman-Affair-Prediction" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <!-- <a href="#" class="icon">
-                                <i class="fas fa-solid fa-link"></i>
-                            </a> -->
-                            <a title="View Application" href="https://woman-affair-prediction.up.railway.app/" target="_blank" rel="noopener noreferrer" class="icon">
-                                <i class="fas fa-solid fa-link"></i>
-                            </a>
-                        </div>
-                    </div>
-                <center><p>Women Affair Prediction</p></center>
-                </div>
-            </div>
-        </section>
-        <section class="container" id="blogs">
-            <div class="blogs-content">
-                <div class="main-title">
-                    <h2>My <span>Services</span><span class="bg-text"> </span></h2>
-                </div>
-                <div class="blogs">
-                    
-                    <div class="blog">
-                        <!-- <img src="img/blog3.jpg" alt=""> -->
-                        <div class="blog-text">
-                            <h4>
-                                <i class="fa-solid fa-robot"></i>   End to End Machine Learning Project
-                            </h4>
-                            <p>
-                                I provide comprehensive end-to-end project development services,
-                                transforming your vision from concept to reality. My expertise encompasses everything from
-                                problem definition and data collection to model development, deployment, and ongoing maintenance. 
-                                With my seamless and efficient process, your project will come to life, tailored to meet your business and client needs.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="blog">
-                        <!-- <img src="img/port1.jpg" alt=""> -->
-                        <div class="blog-text">
-                            <h4>
-                                <i class="fa-solid fa-chart-line"></i>  Data Analysis
-                            </h4>
-                            <p>
-                                I offer comprehensive data analysis services to help you gain valuable insights
-                                 from your data. From data collection and cleansing to in-depth analysis and visualizations using tools like 
-                                 Python and Power BI, I provide a seamless and efficient process. With my expertise, you can make 
-                                 informed decisions, solve business problems, and optimize your operations based on data-driven insights.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="blog">
-                        <!-- <img src="img/port3.jpg" alt=""> -->
-                        <div class="blog-text">
-                            <h4>
-                                <i class="fa-solid fa-table"></i>  Website Scrapper
-                            </h4>
-                            <p>
-                                I specialize in web scraping to extract valuable data from the internet. With expertise in Python, 
-                                web scraping libraries, and headless browsers, I can efficiently collect, preprocess, and store data
-                                 from various online sources. Whether you need periodic data updates, real-time information, or
-                                  historical data, I offer seamless web scraping solutions that align with your specific business and client needs.
-                            </p>
-                        </div>
-                        </div>
-                        <div class="blog">
-                        <div class="blog-text">
-                            <h4>
-                                <i class="fa-solid fa-code"></i>  Web Development
-                            </h4>
-                            <p>
-                                I excel in web development, crafting personalized websites for both personal and business use.
-                                 Using HTML5, CSS3, and JavaScript, I design and build user-friendly websites tailored to your 
-                                 unique requirements. Whether you need an attractive online presence or a sophisticated e-commerce platform, 
-                                 I offer comprehensive web development services that bring your digital vision to life.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section class="container contact" id="contact">
-            <div class="contact-container">
-                <div class="main-title">
-                    <h2>Contact <span>Me</span><span class="bg-text"> </span></h2>
-                </div>
-                <div class="contact-content-con">
-                    <div class="left-contact">
-                        <!-- <h4>Contact me</h4> -->
-                        <br>
-                        <!-- <p>
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                            In, laborum numquam? Quam excepturi perspiciatis quas quasi.
-                        </p> -->
-                        <div class="contact-info">
-                            <div class="contact-item">
-                                <div class="icon">
-                                    <i class="fas fa-map-marker-alt"></i>
-                                    <span>Mumbai, India</span><br>
-                                </div>
-                                <!-- <p>
-                                    
-                                </p> -->
-                            </div>
-                            <div class="contact-item">
-                                <div class="icon">
-                                    <i class="fas fa-envelope"></i>
-                                    <span>aakashpal1198@gmail.com</span><br>
-                                </div>
-                                <!-- <p>
-                                    <span></span>
-                                </p> -->
-                            </div>
-                            <!-- <div class="contact-item">
-                                <div class="icon">
-                                    <i class="fas fa-user-graduate"></i>
-                                    <span>Education</span>
-                                </div>
-                                <p>
-                                    <span>: Sussex University, East Sussex</span>
-                                </p>
-                            </div> -->
-                            <div class="contact-item">
-                                <div class="icon">
-                                    <!-- <i class="fas fa-user-graduate"></i> -->
-                                    <i class="fa-solid fa-square-phone"></i>
-                                    <span>+91 7208449526</span><br>
-                                </div>
-                                <!-- <p>
-                                    <span>: </span>
-                                </p> -->
-                            </div>
-                            <div class="contact-item">
-                                <div class="icon">
-                                    <i class="fas fa-globe-africa"></i>
-                                    <span>English, Hindi, Marathi</span><br>
-                                </div>
-                                <!-- <p>
-                                    <span></span>
-                                </p> -->
-                            </div>
-                        </div>
-                        <div class="contact-icons">
-                            <div class="contact-icon">
-                                <a href="https://www.linkedin.com/in/iamaakashpal/" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-linkedin"></i>
-                                </a>
-                                <a href="https://github.com/iamaakashpal" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://www.youtube.com/channel/UCYBlRxDjQSFtst6WnjcXsqQ" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-youtube"></i>
-                                </a>
-                                <a href="https://iamaakashpal.medium.com/" target="_blank" rel="noopener noreferrer">
-                                    <i class="fab fa-medium"></i>
-                                </a> 
-                            </div>
-                        </div>
-                    </div>
-                    <div class="right-contact">
-                        <form action="" name="submit-to-google-sheet" class="contact-form">
-                            <div class="input-control i-c-2">
-                                <input type="text"  name="Name" required placeholder="YOUR NAME">
-                                <input type="email" name="Email" required placeholder="YOUR EMAIL">
-                            </div>
-                            <div class="input-control">
-                                <input type="text" name="Subject" required placeholder="ENTER SUBJECT">
-                            </div>
-                            <div class="input-control">
-                                <textarea name="Message" id="" cols="15" rows="8" placeholder="Message Here..."></textarea>
-                            </div>
-                            <div class="submit-btn">
-                                <a type="submit" class="main-btn">
-                                    <!-- <span  class="btn-text"></span> -->  
-                                    <button type="submit" class="su-button">Submit</button>
-                                    <!-- <span class="btn-icon"><i class="fa-solid fa-paper-plane"></i></span></a>                                    -->
-                                    <span class="btn-icn"></i></span></a>
-                            </div>
-                        </form>
-                        <span id="msg"></span>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <div class="controls">
-        <div class="control active-btn" data-id="home" title="Home">
-            <i class="fas fa-home"></i>
+        <div class="term-line" id="line2" style="display:none"><span class="prompt">$</span> <span class="cmd" id="cmd2"></span></div>
+        <div class="term-output" id="out2" style="display:none">
+          <div>Senior Software Engineer @ Saama Technologies</div>
+          <div class="dim">LLM apps · agent workflows · MCP integrations · query routing · observability</div>
         </div>
-        <div class="control" data-id="about" title="About Me">
-            <i class="fas fa-user"></i>
+        <div class="term-line" id="line3" style="display:none"><span class="prompt">$</span> <span class="cmd" id="cmd3"></span></div>
+        <div class="term-output" id="out3" style="display:none">
+          <div>AI Engineer / Generative AI Engineer / LLM Engineer</div>
+          <div class="dim">Mumbai or Pune · hybrid or remote</div>
         </div>
-        <div class="control" data-id="portfolio" title="My Projects">
-            <i class="fas fa-briefcase"></i>
-        </div>
-        <div class="control" data-id="blogs" title="My Services">
-            <i class="fas fa-wrench"></i>
-        </div>
-        <div class="control" data-id="contact" title="Contact Me">
-            <i class="fas fa-envelope-open"></i>
-        </div>
+        <div class="term-cursor" id="cursor"></div>
+      </div>
     </div>
-    <div class="theme-btn">
-        <i class="fas fa-adjust"></i>
+    <div class="hero-tagline">
+      <p>"The real engineering challenge isn't getting a demo to work. It's making it reliable, observable and trusted in production."</p>
     </div>
-    <script src="app.js"></script>
-    <!-- <script>
-        const scriptURL = 'https://script.google.com/macros/s/AKfycbzTL8SZsheagvkNmxzWk0q7sUq9H4KY-QmHNgPjl_Gw8I8tcGEVL8mw5yjxYU50vbQpag/exec'
-        const form = document.forms['submit-to-google-sheet']
-        const msg = document.getElementById("msg")
-      
-        form.addEventListener('submit', e => {
-          e.preventDefault()
-          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-            .then(response => {
-                msg.innerHTML = "Message Sent Successfully"
-                setTimeout(function(){
-                    msg.innerHTML = ""
-                },2500)
-                form.reset()
-            })
-            .catch(error => console.error('Error!', error.message))
-        })
-      </script> -->
-      <script>
-        const scriptURL = 'https://script.google.com/macros/s/AKfycbzTL8SZsheagvkNmxzWk0q7sUq9H4KY-QmHNgPjl_Gw8I8tcGEVL8mw5yjxYU50vbQpag/exec'
-        const form = document.forms['submit-to-google-sheet']
-        const msg = document.getElementById("msg")
-      
-        form.addEventListener('submit', e => {
-          e.preventDefault();
-          msg.innerHTML = "Message Sent Successfully"; // Show message immediately
-          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-            .then(response => {
-                setTimeout(function(){
-                    msg.innerHTML = ""; // Clear the message after a delay
-                }, 500);
-                form.reset();
-            })
-            .catch(error => {
-                console.error('Error!', error.message);
-                msg.innerHTML = "Message Sent Failed"; // Show an error message
-            });
-        })
-    </script>
-    
+  </div>
+</section>
+
+<!-- IMPACT NUMBERS -->
+<section class="impact">
+  <div class="container">
+    <div class="stat-grid">
+      <div class="stat">
+        <span class="stat-num">95%+</span>
+        <span class="stat-label">retrieval accuracy in production</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">6+</span>
+        <span class="stat-label">enterprise AI products shipped</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">~5s</span>
+        <span class="stat-label">response latency at scale</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">21</span>
+        <span class="stat-label">LLM-routed enterprise routes</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">~3 yrs</span>
+        <span class="stat-label">production GenAI experience</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">30–40%</span>
+        <span class="stat-label">workflow efficiency improvement</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK / PROJECTS -->
+<section class="section" id="work">
+  <div class="container">
+    <h2 class="section-heading">What I've shipped</h2>
+    <div class="project-list">
+
+      <div class="project">
+        <div class="project-meta">
+          <span class="project-tag">Fortune 500 · Japanese insurer</span>
+          <span class="project-badge">95%+ retrieval</span>
+        </div>
+        <h3 class="project-title">Enterprise Insurance Sales Assistant</h3>
+        <p class="project-desc">LangGraph multi-agent system with Qdrant hybrid retrieval (dense + sparse BM42) for multilingual sales conversations. 95%+ retrieval accuracy in production, responses in ~5 seconds. LangSmith tracing, streaming FastAPI endpoints, PostgreSQL analytics and custom tool orchestration. Deployed on Azure Kubernetes with CI/CD.</p>
+        <div class="tag-row">
+          <span class="tag">LangGraph</span><span class="tag">Qdrant</span><span class="tag">BM42</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">LangSmith</span><span class="tag">AKS</span><span class="tag">GitHub Actions</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-meta">
+          <span class="project-tag">Fortune 500 · Insurance company</span>
+        </div>
+        <h3 class="project-title">HR Policy Assistant</h3>
+        <p class="project-desc">Grade-aware HR assistant on LangGraph and Gemini 2.5 Pro (via LiteLLM) with JWT employee authentication and role-specific policy retrieval. Qdrant RAG with streaming responses, inline citations and Google Cloud Storage, deployed on Kubernetes (GCP).</p>
+        <div class="tag-row">
+          <span class="tag">LangGraph</span><span class="tag">Gemini 2.5 Pro</span><span class="tag">LiteLLM</span><span class="tag">Qdrant</span><span class="tag">JWT</span><span class="tag">GCP</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-meta">
+          <span class="project-tag">Saama Technologies</span>
+          <span class="project-badge">21 routed routes</span>
+        </div>
+        <h3 class="project-title">Enterprise Chatbot Platform</h3>
+        <p class="project-desc">Langfuse tracing integrated end-to-end: one trace per turn, LLM and tool callbacks as child spans with session, user and tenant metadata. Chat memory migrated from S3 JSON to PostgreSQL JSONB with Redis hot cache and LangGraph Postgres checkpointers. MCP tool workflows with identity-bound calls and permission checks. LLM-based query routing with confidence-based clarification and page-context routing.</p>
+        <div class="tag-row">
+          <span class="tag">Langfuse</span><span class="tag">LangGraph</span><span class="tag">MCP</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">FastAPI</span>
+        </div>
+      </div>
+
+      <div class="project-row-two">
+        <div class="project project-sm">
+          <div class="project-meta">
+            <span class="project-badge">-30% interaction time</span>
+          </div>
+          <h3 class="project-title">AI Avatar Agent</h3>
+          <p class="project-desc">Customized SadTalker into a video-generation pipeline with LLMs, RAG retrieval and ElevenLabs TTS.</p>
+          <div class="tag-row">
+            <span class="tag">SadTalker</span><span class="tag">RAG</span><span class="tag">ElevenLabs</span>
+          </div>
+        </div>
+
+        <div class="project project-sm">
+          <h3 class="project-title">Smart BI Assistant</h3>
+          <p class="project-desc">Natural-language-to-chart assistant using LiteLLM and OpenAI Assistants v2 — 2D, 3D and 4D charts from CSV, Excel and JSON.</p>
+          <div class="tag-row">
+            <span class="tag">LiteLLM</span><span class="tag">OpenAI Assistants v2</span>
+          </div>
+        </div>
+
+        <div class="project project-sm">
+          <h3 class="project-title">React AI Chatbot Framework</h3>
+          <p class="project-desc">Reusable chatbot UI with SSE streaming, microphone input and PDF citation previews — deployed across 6+ enterprise AI products.</p>
+          <div class="tag-row">
+            <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">SSE</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section section-dark" id="skills">
+  <div class="container">
+    <h2 class="section-heading">Toolbox</h2>
+    <div class="skill-groups">
+      <div class="skill-group">
+        <h4 class="skill-group-title">Generative AI &amp; Agents</h4>
+        <div class="skill-chips">
+          <span>LangGraph</span><span>LangChain</span><span>MCP</span><span>RAG</span><span>Multi-Agent Systems</span><span>Prompt Engineering</span><span>Tool Calling</span><span>Guardrails</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4 class="skill-group-title">LLMs &amp; APIs</h4>
+        <div class="skill-chips">
+          <span>OpenAI API</span><span>Anthropic API</span><span>Claude</span><span>Gemini</span><span>Mistral</span><span>Ollama</span><span>LiteLLM</span><span>Hugging Face</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4 class="skill-group-title">Vector Search &amp; Retrieval</h4>
+        <div class="skill-chips">
+          <span>Qdrant</span><span>pgvector</span><span>Semantic Search</span><span>Hybrid RAG</span><span>BM42</span><span>Chunking Strategies</span><span>Metadata Filtering</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4 class="skill-group-title">LLMOps &amp; Observability</h4>
+        <div class="skill-chips">
+          <span>Langfuse</span><span>LangSmith</span><span>LLM Tracing</span><span>Request-Level Logging</span><span>LLM-as-judge</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4 class="skill-group-title">Cloud &amp; MLOps</h4>
+        <div class="skill-chips">
+          <span>Azure</span><span>GCP</span><span>AWS</span><span>Kubernetes</span><span>Docker</span><span>GitHub Actions</span><span>SageMaker</span><span>Vertex AI</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4 class="skill-group-title">Backend &amp; Databases</h4>
+        <div class="skill-chips">
+          <span>Python</span><span>FastAPI</span><span>Flask</span><span>PostgreSQL</span><span>Redis</span><span>MongoDB</span><span>MySQL</span><span>React</span><span>TypeScript</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE / TRACE -->
+<section class="section" id="experience">
+  <div class="container">
+    <h2 class="section-heading">Career trace</h2>
+    <p class="section-sub">My career as a distributed trace — each role a span, each bullet a child span.</p>
+
+    <div class="trace">
+
+      <div class="trace-span current">
+        <div class="trace-header">
+          <div class="trace-name">Saama Technologies</div>
+          <div class="trace-meta">Senior Software Engineer · Jun 2026 – Present · Pune (Hybrid)</div>
+        </div>
+        <div class="trace-bar"><div class="trace-fill" style="width:100%"></div></div>
+        <ul class="trace-items">
+          <li>Integrated Langfuse tracing: one trace per turn, LLM and tool callbacks as child spans, plus session/user/tenant metadata</li>
+          <li>Migrated chat memory from AWS S3 JSON to PostgreSQL JSONB with Redis hot cache and LangGraph Postgres checkpointers</li>
+          <li>Integrated MCP tool workflows for clinical-data generation and review with identity-bound calls and permission checks</li>
+          <li>Improved LLM-based query routing across 21 enterprise routes with confidence-based clarification and page-context routing</li>
+          <li>Added structured request-level logging and fixed a session-context cross-contamination bug</li>
+        </ul>
+        <div class="trace-stack">Python · LangGraph · Langfuse · MCP · PostgreSQL · Redis · AWS S3 · FastAPI</div>
+      </div>
+
+      <div class="trace-span">
+        <div class="trace-header">
+          <div class="trace-name">Fulcrum Digital</div>
+          <div class="trace-meta">AI Scientist · Jan 2024 – May 2026 · Mumbai (Hybrid)</div>
+        </div>
+        <div class="trace-bar"><div class="trace-fill" style="width:85%"></div></div>
+        <p class="trace-context">Built multi-agent and RAG products for Fortune 500 clients — 6+ enterprise AI products serving thousands of queries weekly, improving workflow efficiency by 30–40%.</p>
+        <ul class="trace-items">
+          <li>Designed and deployed LangGraph multi-agent system with Qdrant hybrid RAG — 95%+ retrieval accuracy, ~5s responses</li>
+          <li>Built grade-aware HR Policy Assistant on LangGraph + Gemini 2.5 Pro with JWT auth and GCP Kubernetes deployment</li>
+          <li>Customized SadTalker into video-generation pipeline with ElevenLabs TTS — 30% reduction in customer interaction time</li>
+          <li>Built Smart BI Assistant for 2D/3D/4D chart generation from CSV, Excel and JSON via OpenAI Assistants v2</li>
+          <li>Built reusable React chatbot framework (SSE streaming, mic input, PDF citations) used across 6+ products</li>
+        </ul>
+        <div class="trace-stack">LangGraph · Qdrant · LangSmith · LiteLLM · Gemini · FastAPI · Azure · GCP · Kubernetes</div>
+      </div>
+
+      <div class="trace-span trace-dim">
+        <div class="trace-header">
+          <div class="trace-name">iNeuron.ai</div>
+          <div class="trace-meta">Machine Learning Intern · Aug 2022 – Jan 2024 · Remote</div>
+        </div>
+        <div class="trace-bar"><div class="trace-fill" style="width:50%"></div></div>
+        <ul class="trace-items">
+          <li>Gradient Boosting regression model — adjusted R² of 0.87</li>
+          <li>Flask app deployed on AWS EC2 with GitHub Actions CI/CD</li>
+          <li>Power BI dashboard for FAA bird-strike data analysis</li>
+        </ul>
+        <div class="trace-stack">Python · Scikit-learn · Flask · AWS EC2 · GitHub Actions · Power BI</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-contact" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <h2 class="contact-heading">Let's build something</h2>
+      <p class="contact-sub">If you're building production GenAI and want to talk agents, RAG or MCP — I'm open to AI Engineer, Generative AI Engineer or LLM Engineer roles in Mumbai or Pune (hybrid or remote).</p>
+      <div class="contact-code">
+        <pre><span class="c-key">"role"</span>: [<span class="c-str">"AI Engineer"</span>, <span class="c-str">"Generative AI Engineer"</span>, <span class="c-str">"LLM Engineer"</span>],
+<span class="c-key">"location"</span>: [<span class="c-str">"Mumbai"</span>, <span class="c-str">"Pune"</span>],
+<span class="c-key">"mode"</span>: [<span class="c-str">"hybrid"</span>, <span class="c-str">"remote"</span>],
+<span class="c-key">"contact"</span>: <span class="c-str">"aakashshyampal@gmail.com"</span></pre>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:aakashshyampal@gmail.com" class="contact-btn primary">Send email</a>
+        <a href="https://www.linkedin.com/in/iamaakashpal" target="_blank" rel="noopener" class="contact-btn">LinkedIn</a>
+        <a href="https://github.com/iamaakashpal" target="_blank" rel="noopener" class="contact-btn">GitHub</a>
+        <a href="https://www.youtube.com/@iamaakashpal" target="_blank" rel="noopener" class="contact-btn">YouTube</a>
+        <a href="Aakash_Pal_Resume.pdf" download class="contact-btn">Resume</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <span>Aakash Shyam Pal · AI Engineer · Mumbai</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
 </body>
 </html>
